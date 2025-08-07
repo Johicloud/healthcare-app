@@ -1,0 +1,37 @@
+nohup: ignoring input
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.1.0)
+
+2025-08-07T20:39:29.129Z  INFO 4967 --- [           main] com.example.healthcare.HealthcareApp     : Starting HealthcareApp v0.0.1-SNAPSHOT using Java 17.0.15 with PID 4967 (/root/healthcare-app/healthcare-app/healthcare-app/healthcare-app/target/healthcare-app-0.0.1-SNAPSHOT.jar started by root in /root/healthcare-app/healthcare-app/healthcare-app/healthcare-app)
+2025-08-07T20:39:29.136Z  INFO 4967 --- [           main] com.example.healthcare.HealthcareApp     : No active profile set, falling back to 1 default profile: "default"
+2025-08-07T20:39:30.924Z  INFO 4967 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
+2025-08-07T20:39:30.940Z  INFO 4967 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-07T20:39:30.941Z  INFO 4967 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.8]
+2025-08-07T20:39:31.069Z  INFO 4967 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-07T20:39:31.075Z  INFO 4967 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1797 ms
+2025-08-07T20:39:31.646Z  INFO 4967 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8081 (http) with context path ''
+2025-08-07T20:39:31.671Z  INFO 4967 --- [           main] com.example.healthcare.HealthcareApp     : Started HealthcareApp in 3.356 seconds (process running for 4.045)
+2025-08-07T20:43:38.715Z  INFO 4967 --- [0.0-8081-exec-1] o.apache.coyote.http11.Http11Processor   : Error parsing HTTP request header
+ Note: further occurrences of HTTP request parsing errors will be logged at DEBUG level.
+
+java.lang.IllegalArgumentException: Invalid character found in method name [0x160x030x010x060xe00x010x000x060xdc0x030x03j0xe7C0xf70x980xca0xc90x030x85^0x8b0x980x0090xb1E0xe90x7f0xbd0x810xb00xb8C0xd30x1cKp0xb3J0xd50xd3L ]. HTTP method names must be tokens
+	at org.apache.coyote.http11.Http11InputBuffer.parseRequestLine(Http11InputBuffer.java:407) ~[tomcat-embed-core-10.1.8.jar!/:na]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:263) ~[tomcat-embed-core-10.1.8.jar!/:na]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.8.jar!/:na]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:894) ~[tomcat-embed-core-10.1.8.jar!/:na]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741) ~[tomcat-embed-core-10.1.8.jar!/:na]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.8.jar!/:na]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) ~[tomcat-embed-core-10.1.8.jar!/:na]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.8.jar!/:na]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) ~[tomcat-embed-core-10.1.8.jar!/:na]
+	at java.base/java.lang.Thread.run(Thread.java:840) ~[na:na]
+
+2025-08-07T20:43:42.209Z  INFO 4967 --- [0.0-8081-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-07T20:43:42.210Z  INFO 4967 --- [0.0-8081-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-07T20:43:42.211Z  INFO 4967 --- [0.0-8081-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
